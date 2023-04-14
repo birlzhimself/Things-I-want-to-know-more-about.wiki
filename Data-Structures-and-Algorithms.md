@@ -14,4 +14,14 @@ Tailor the recursion to take advantage of tail-call optimization, which allows t
 Use an iterative solution instead of a recursive one. Iterative solutions typically use a loop to repeatedly execute a set of instructions, which avoids the problem of stack overflow.
 It's important to test the recursion with different inputs to ensure that it works correctly and doesn't cause a stack overflow.
 
-Recourses:
+##Recourses:
+
+### Videos:
+
+[Basic Recursion](https://www.youtube.com/watch?v=vPEJSJMg4jY)
+[Data Structures in 15 Minutes](https://www.youtube.com/watch?v=sVxBVvlnJsM)
+[Big O Explained](https://www.youtube.com/watch?v=v4cd1O4zkGw)
+
+### Read
+[Basic Data Structures](https://towardsdatascience.com/8-common-data-structures-every-programmer-must-know-171acf6a1a42)
+[Why Big O](https://triplebyte.com/blog/why-you-should-learn-big-o-and-stop-hacking-your-way-through-algorithms)
