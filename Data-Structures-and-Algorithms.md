@@ -4,8 +4,6 @@ When choosing the most appropriate data structure to solve a problem, one of the
 
 ## How can we ensure that we’ll avoid an infinite recursive call stack?
 
-To avoid an infinite recursive call stack, we can:
-
 To avoid infinite recursive call stack, there are several measures that can be taken. Firstly, ensure that the base case of the recursion is defined correctly and can be reached to terminate the recursion as intended. Secondly, for large inputs, set a maximum recursion depth or use a loop instead of recursion to limit the depth of the recursion. Thirdly, tailor the recursion to take advantage of tail-call optimization, which can transform the recursive function into a loop and eliminate the need for a call stack. Fourthly, consider using an iterative solution instead of a recursive one as it executes a set of instructions repeatedly within a loop, avoiding the problem of stack overflow. Lastly, testing the recursion with various inputs is essential to ensure it works correctly and does not result in a stack overflow.
 
 ##Recourses:
