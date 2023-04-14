@@ -1,9 +1,11 @@
-What is one of the more important things you should consider when deciding which data structure is best suited to solve a particular problem?
+## What is one of the more important things you should consider when deciding which data structure is best suited to solve a particular problem?
+
 One of the more important things to consider when deciding which data structure is best suited to solve a particular problem is the efficiency of the operations that will be performed on the data structure. Different data structures have different time complexities for various operations, such as insertion, deletion, search, and traversal. It's important to analyze the requirements of the problem and choose a data structure that will provide the necessary efficiency for those operations.
 
 Other factors that could be considered include the space complexity of the data structure, the type of data being stored, the frequency and type of operations being performed, and the ease of implementation and maintenance.
 
-How can we ensure that we’ll avoid an infinite recursive call stack?
+## How can we ensure that we’ll avoid an infinite recursive call stack?
+
 To avoid an infinite recursive call stack, we can:
 
 Make sure that the base case of the recursion is defined correctly and is reachable. This will ensure that the recursion terminates when it is supposed to.
