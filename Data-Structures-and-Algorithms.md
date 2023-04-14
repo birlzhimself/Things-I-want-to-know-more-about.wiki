@@ -13,3 +13,5 @@ Limit the depth of the recursion by setting a maximum recursion depth or using a
 Tailor the recursion to take advantage of tail-call optimization, which allows the recursive function to be transformed into a loop and eliminates the need for a call stack.
 Use an iterative solution instead of a recursive one. Iterative solutions typically use a loop to repeatedly execute a set of instructions, which avoids the problem of stack overflow.
 It's important to test the recursion with different inputs to ensure that it works correctly and doesn't cause a stack overflow.
+
+Recourses; 
