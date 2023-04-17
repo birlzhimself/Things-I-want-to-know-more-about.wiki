@@ -11,7 +11,7 @@ It starts with the basics of navigating the file system, including understanding
 
 ## [More About Files](https://ryanstutorials.net/linuxtutorial/aboutfiles.php) - Find out some interesting characteristics of files and directories in a Linux environment.
 
-This provides a comprehensive guide to understanding files in the Linux operating system and covers various topics such as file types, file permissions, file ownership, and file manipulation commands.
+This is a guide to understand files in the Linux operating system and covers various topics such as file types, file permissions, file ownership, and file manipulation commands.
 
 Starts with an introduction to the types of files found in Linux, including regular files, directories, symbolic links, and device files. It then proceeds to explain the basics of file permissions and ownership, including how to use the chmod command to modify file permissions and the chown command to change file ownership.
 
@@ -30,3 +30,7 @@ This tutorial has a detailed guide on how to navigate the Linux file system usin
 Again, starts with the basics of navigating, including understanding the root directory, relative and absolute paths, and file and directory names. It then proceeds to more advanced topics such as navigating multiple directories, using wildcard characters, and viewing file and directory permissions.
 
 ## [Cheat Sheet](https://ryanstutorials.net/linuxtutorial/cheatsheet.php) - A quick reference for the main points covered in this tutorial.
+
+This covers the main points we learned before and a printable cheat sheet that serves as a quick reference guide for the most commonly used commands and their syntax.
+
+The cheat sheet covers various topics such as file management, process management, user and group management, networking, and system information. It includes the basic syntax and options for each command, as well as a brief description of its purpose.
