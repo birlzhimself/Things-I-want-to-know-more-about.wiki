@@ -1,7 +1,7 @@
 ## [The Command Line](https://ryanstutorials.net/linuxtutorial/commandline.php) - What is it, how does it work and how do I get to one.
 
 This provides a comprehensive tutorial on the Linux command line interface, and covers various topics, including navigating the file system, working with files and directories, file permissions, user and group management, package management, and process management. 
-It's organized into several sections, each of which provides a detailed explanation of a particular aspect of the Linux command line. It also includes examples and exercises to help users practice and reinforce their understanding of the concepts covered. Not Ah Hah moment.
+It's organized into several sections, each of which provides a detailed explanation of a particular aspect of the Linux command line and also includes examples and exercises to help users practice and reinforce their understanding of the concepts covered. Not Ah Hah moment.
 
 ## [Basic Navigation](https://ryanstutorials.net/linuxtutorial/navigation.php) - An introduction to the Linux directory system and how to get around it.
 
